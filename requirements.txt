@@ -1,0 +1,10 @@
+requests
+aiohttp
+asyncio
+openai-agents
+dotenv
+mermaid-py
+playwright
+boto3
+fastapi
+uvicorn
